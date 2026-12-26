@@ -1,0 +1,7 @@
+# Example sample shape only — invented values.
+# Never commit real provider names, account identifiers, or API keys.
+name: example-gateway
+declared_prompt_tokens: 120
+reported_prompt_tokens: 6420
+completion_tokens: 300
+latency_ms: 18000
